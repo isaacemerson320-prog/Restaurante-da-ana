@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurante da Ana — Comida caseira em Utinga</title>
+<meta name="claude:search" content="Prévia de site de uma página para um restaurante de comida caseira em Utinga, Bahia. Mostra apresentação, cardápio de exemplo, horário de funcionamento, endereço e botão de pedido pelo WhatsApp. Visual quente e acolhedor, em tons de terracota e creme, pensado para celular. Também pode ser chamado de landing page ou site de restaurante.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff6e8;--paper:#fffaf2;--terra:#b8451f;--terra-d:#8f3214;--leaf:#4f7a2e;--gold:#e9a62e;--ink:#3a2418;--muted:#7a6252}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#1f9d55;color:#fff}
+.btn-out{border-color:var(--terra);color:var(--terra)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--ink);color:#ffe9c7;text-align:center;font-size:.8rem;padding:6px 12px;letter-spacing:.02em}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,246,232,.95);backdrop-filter:blur(6px);border-bottom:1px solid #ecd9bd}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-family:'Fraunces',serif;font-weight:800;color:var(--terra);font-size:1.25rem;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;font-weight:600;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--ink)}
+@media(max-width:620px){nav ul{display:none}}
+</style>
+<div class="demo">Prévia de demonstração — textos e preços de exemplo</div>
+<nav><div class="wrap">
+  <a class="logo" href="#topo">Restaurante da Ana</a>
+  <ul><li><a href="#sobre">Sobre</a></li><li><a href="#cardapio">Cardápio</a></li><li><a href="#visite">Onde estamos</a></li></ul>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(160deg,var(--terra) 0%,var(--terra-d) 100%);color:#fff;padding:72px 0 88px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;background:var(--gold);opacity:.22}
+.hero::before{content:"";position:absolute;left:-60px;bottom:-110px;width:260px;height:260px;border-radius:50%;background:#fff;opacity:.08}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;background:rgba(255,255,255,.18);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:18px}
+.hero h1{font-size:clamp(2.3rem,7vw,3.9rem);font-weight:800;max-width:14ch;margin-bottom:16px}
+.hero p{font-size:1.15rem;max-width:44ch;opacity:.95;margin-bottom:28px}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-out{border-color:#fff;color:#fff}
+.open{margin-top:26px;font-size:.95rem;opacity:.9}
+</style>
+<header class="hero" id="topo"><div class="wrap">
+  <span class="tag">Comida caseira · Utinga, Bahia</span>
+  <h1>Sabor de casa na hora do almoço</h1>
+  <p>Comida feita com carinho, ambiente limpo e familiar, e preço que cabe no bolso.</p>
+  <div class="row">
+    <a class="btn btn-wa" href="https://wa.me/5575988634614">Pedir pelo WhatsApp</a>
+    <a class="btn btn-out" href="#cardapio">Ver cardápio</a>
+  </div>
+  <p class="open">Segunda a sábado, das 7h30 às 15h</p>
+</div></header>
+
+<style>
+.sec{padding:64px 0}
+.sec h2{font-size:clamp(1.8rem,5vw,2.5rem);color:var(--terra);margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:30px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.about .box{background:var(--paper);border:1px solid #ecd9bd;border-radius:20px;padding:26px}
+.about li{list-style:none;padding:9px 0 9px 32px;position:relative;font-weight:600}
+.about li::before{content:"";position:absolute;left:0;top:15px;width:18px;height:18px;border-radius:50%;background:var(--leaf)}
+.about li::after{content:"";position:absolute;left:6px;top:19px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+@media(max-width:700px){.about{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="sobre"><div class="wrap about">
+  <div>
+    <h2>Quem é a Ana</h2>
+    <p class="lead" style="margin-bottom:0">Aqui a comida é simples, saborosa e feita todo dia. É o lugar para almoçar bem em Utinga, com atendimento de quem trata o cliente como visita da família.</p>
+  </div>
+  <div class="box"><ul>
+    <li>Comida caseira todos os dias</li>
+    <li>Ambiente limpo e organizado</li>
+    <li>Atendimento familiar</li>
+    <li>Preço justo</li>
+  </ul></div>
+</div></section>
+
+<style>
+.menu-bg{background:var(--paper);border-top:1px solid #ecd9bd;border-bottom:1px solid #ecd9bd}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #ecd9bd;border-radius:18px;padding:22px}
+.card h3{font-size:1.25rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:12px}
+.price{font-family:'Fraunces',serif;font-weight:800;font-size:1.35rem;color:var(--leaf)}
+.chip{display:inline-block;background:var(--gold);color:var(--ink);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.note{margin-top:22px;font-size:.85rem;color:var(--muted);font-style:italic}
+</style>
+<section class="sec menu-bg" id="cardapio"><div class="wrap">
+  <h2>Cardápio</h2>
+  <p class="lead">Pratos do dia e bebidas. O cardápio muda conforme o dia, então confirme pelo WhatsApp.</p>
+  <div class="grid">
+    <div class="card"><span class="chip">Mais pedido</span><h3>Prato feito</h3><p>Arroz, feijão, macarrão, salada e a carne do dia.</p><div class="price">R$ 18,00</div></div>
+    <div class="card"><h3>Feijoada</h3><p>Feijoada completa com arroz, farofa, couve e laranja.</p><div class="price">R$ 25,00</div></div>
+    <div class="card"><h3>Frango assado</h3><p>Frango temperado e assado, acompanha arroz e salada.</p><div class="price">R$ 20,00</div></div>
+    <div class="card"><h3>Marmita</h3><p>Prato feito para levar, embalado na hora.</p><div class="price">R$ 20,00</div></div>
+    <div class="card"><h3>Sucos naturais</h3><p>Copo de suco da fruta do dia.</p><div class="price">R$ 6,00</div></div>
+    <div class="card"><h3>Refrigerantes</h3><p>Lata ou garrafa, geladinho.</p><div class="price">R$ 6,00</div></div>
+  </div>
+  <p class="note">Cardápio e valores de exemplo, para serem trocados pelos reais.</p>
+</div></section>
+
+<style>
+.info{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.info .card h3{color:var(--terra);margin-bottom:10px}
+.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+.hours td{padding:7px 0;border-bottom:1px dashed #e4cfae}
+.hours td:last-child{text-align:right;font-weight:700}
+.closed{color:#a33}
+@media(max-width:700px){.info{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="visite"><div class="wrap">
+  <h2>Onde estamos</h2>
+  <p class="lead">Venha almoçar com a gente ou peça pelo WhatsApp.</p>
+  <div class="info">
+    <div class="card">
+      <h3>Horário</h3>
+      <table class="hours">
+        <tr><td>Segunda a sexta</td><td>7h30 às 15h</td></tr>
+        <tr><td>Sábado</td><td>7h30 às 15h</td></tr>
+        <tr><td>Domingo</td><td class="closed">Fechado</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Endereço e contato</h3>
+      <p style="color:var(--ink)">Av. Paulo Souto<br>Utinga, Bahia · CEP 46810-000</p>
+      <p style="color:var(--ink)">WhatsApp: <strong>(75) 98863-4614</strong></p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a class="btn btn-wa" href="https://wa.me/5575988634614">Chamar no WhatsApp</a>
+        <a class="btn btn-out" href="https://www.google.com/maps/place/?q=place_id:ChIJq3X9syYzagcRX5V0ANsDUk4">Ver no mapa</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:#ffe9c7;text-align:center;padding:30px 20px;font-size:.9rem}
+footer strong{font-family:'Fraunces',serif;font-size:1.1rem;display:block;margin-bottom:4px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;background:#1f9d55;color:#fff;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+</style>
+<footer><strong>Restaurante da Ana</strong>Av. Paulo Souto · Utinga, BA · Segunda a sábado, 7h30 às 15h</footer>
+<a class="fab" href="https://wa.me/5575988634614">WhatsApp</a>
+
+</body>
+</html>
